@@ -13,6 +13,9 @@ env/
 
 # 数据库和日志文件（本地测试数据）
 *.db
+*.db-shm
+*.db-wal
+*.db-journal
 *.sqlite3
 *.log
 
